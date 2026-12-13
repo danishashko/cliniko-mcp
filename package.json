@@ -1,0 +1,61 @@
+{
+  "name": "cliniko-mcp",
+  "version": "0.1.0",
+  "description": "Unofficial MCP server for the Cliniko practice management API (TypeScript edition). Not affiliated with Cliniko.",
+  "mcpName": "io.github.danishashko/cliniko-mcp",
+  "author": "Daniel Shashko",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/danishashko/cliniko-mcp.git"
+  },
+  "homepage": "https://github.com/danishashko/cliniko-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/danishashko/cliniko-mcp/issues"
+  },
+  "keywords": [
+    "cliniko",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "practice-management",
+    "clinic",
+    "healthcare",
+    "unofficial"
+  ],
+  "main": "./dist/src/mcp.js",
+  "types": "./dist/src/mcp.d.ts",
+  "exports": {
+    ".": "./dist/src/mcp.js"
+  },
+  "files": [
+    "dist/src",
+    "!dist/src/**/*.map"
+  ],
+  "bin": {
+    "cliniko-mcp": "./dist/src/mcp.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "clean": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\"",
+    "build": "npm run clean && tsc -p tsconfig.json",
+    "test": "npm run build && node --test dist/test/*.test.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "prepublishOnly": "npm test"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "cliniko-sdk": "^0.2.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "~5.9"
+  }
+}

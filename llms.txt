@@ -1,0 +1,21 @@
+# cliniko-mcp
+
+> Unofficial MCP server for the Cliniko practice management API, in TypeScript and Python. Not affiliated with Cliniko. Read-only by default. Built on cliniko-sdk.
+
+## Docs
+
+- [README](https://github.com/danishashko/cliniko-mcp/blob/main/README.md): setup for Claude Desktop, Claude Code and Cursor, tools, safety switches
+- [Python README](https://github.com/danishashko/cliniko-mcp/blob/main/python/README.md): the Python edition
+- [AGENTS.md](https://github.com/danishashko/cliniko-mcp/blob/main/AGENTS.md): layout, commands and rules for contributors and coding agents
+- [SECURITY.md](https://github.com/danishashko/cliniko-mcp/blob/main/SECURITY.md): reporting a vulnerability
+- [CHANGELOG](https://github.com/danishashko/cliniko-mcp/blob/main/CHANGELOG.md): release notes
+
+## Packages
+
+- [npm](https://www.npmjs.com/package/cliniko-mcp): `npx -y cliniko-mcp` starts the server
+- [PyPI](https://pypi.org/project/cliniko-mcp/): `uvx cliniko-mcp` starts the server
+
+## Related packages
+
+- cliniko-sdk, the client this server is built on: [GitHub](https://github.com/danishashko/cliniko-sdk), [npm](https://www.npmjs.com/package/cliniko-sdk), [PyPI](https://pypi.org/project/cliniko-sdk/)
+- cliniko-cli, command line: [GitHub](https://github.com/danishashko/cliniko-cli), [npm](https://www.npmjs.com/package/cliniko-cli), [PyPI](https://pypi.org/project/cliniko-cli/)

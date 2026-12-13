@@ -1,0 +1,45 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "cliniko-mcp"
+version = "0.1.0"
+description = "Unofficial MCP server for the Cliniko practice management API (Python edition). Not affiliated with Cliniko."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "Daniel Shashko" }]
+keywords = ["cliniko", "mcp", "mcp-server", "model-context-protocol", "practice-management", "clinic", "healthcare", "unofficial"]
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent", "Typing :: Typed"]
+dependencies = [
+  "cliniko-sdk>=0.2,<0.3",
+  "mcp>=1.10,<2",
+]
+
+[project.scripts]
+cliniko-mcp = "cliniko_mcp.server:main"
+
+[project.urls]
+Homepage = "https://github.com/danishashko/cliniko-mcp"
+Repository = "https://github.com/danishashko/cliniko-mcp"
+Issues = "https://github.com/danishashko/cliniko-mcp/issues"
+Changelog = "https://github.com/danishashko/cliniko-mcp/blob/main/CHANGELOG.md"
+
+[dependency-groups]
+dev = ["pytest>=8", "anyio>=4", "ruff>=0.6"]
+
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cliniko_mcp"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
